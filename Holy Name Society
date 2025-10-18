@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Holy Name Society – St. Christopher Parish & School</title>
+  <meta name="description" content="Men of faith, united in service. Since 1953, the Holy Name Society serves St. Christopher Parish & School through community, service, and leadership." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="#top">
+        <img src="assets/hns-logo.png" alt="HNS Logo" width="44" height="44" />
+        <span>Holy Name Society</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu" class="menu">
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#get-involved" class="btn btn-small">Get Involved</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero container" role="banner">
+      <div class="hero__text">
+        <h1>Men of Faith, United in Service</h1>
+        <p>Founded in 1953, the Holy Name Society represents the men of St. Christopher Parish & School, leading by example through service, fellowship, and support.</p>
+        <div class="hero__cta">
+          <a class="btn" href="#get-involved">Join Us</a>
+          <a class="btn btn-outline" href="#events">See Events</a>
+        </div>
+      </div>
+      <div class="hero__logo">
+        <img src="assets/hns-logo.png" alt="Holy Name Society crest" />
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <!-- Mission -->
+    <section id="mission" class="section container">
+      <div class="grid-2">
+        <div>
+          <h2>Our Mission</h2>
+          <p>The Holy Name Society Board dedicates its efforts to modeling what it means to lead by example.</p>
+          <ul class="checklist">
+            <li>Assist the pastor, parish, school, and administrators in key objectives.</li>
+            <li>Organize and support programs that bring families together.</li>
+            <li>Increase awareness of and participation in our community.</li>
+          </ul>
+        </div>
+        <div class="card quote">
+          <p class="large">“Whatever you did for one of the least of these brothers and sisters of mine, you did for me.”</p>
+          <p class="quote__attr">— Matthew 25:40</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events -->
+    <section id="events" class="section section--alt">
+      <div class="container">
+        <h2>Annual Events & Outreach</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Donut Sundays</h3>
+            <p>Monthly fellowship after Mass to connect families and welcome newcomers.</p>
+          </article>
+          <article class="card">
+            <h3>Food Pantry Drives</h3>
+            <p>Collecting and delivering essentials to support our local neighbors in need.</p>
+          </article>
+          <article class="card">
+            <h3>Thanksgiving Meals for the Unhoused</h3>
+            <p>Preparing and serving meals with dignity and compassion.</p>
+          </article>
+          <article class="card">
+            <h3>Fit For a King</h3>
+            <p>A signature event rallying support for parish and school initiatives.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video -->
+    <section id="video" class="section container">
+      <h2>Watch Our Story</h2>
+      <!-- Replace the src with your final hosted video link (YouTube/Vimeo/file) -->
+      <div class="video-embed">
+        <iframe title="Holy Name Society Video"
+          src="https://www.youtube.com/embed/VIDEO_ID_HERE"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen></iframe>
+      </div>
+      <p class="muted">Prefer reading? <a href="#mission">See our mission above</a>.</p>
+    </section>
+
+    <!-- Get Involved -->
+    <section id="get-involved" class="section section--accent">
+      <div class="container grid-2">
+        <div>
+          <h2>Get Involved</h2>
+          <p>Whether you can give an hour a month or lead a full event, there’s a place for you.</p>
+          <ul class="checklist">
+            <li>Volunteer at events</li>
+            <li>Mentor and support school initiatives</li>
+            <li>Help coordinate outreach and service projects</li>
+          </ul>
+          <a class="btn btn-light" href="#contact">Sign Up</a>
+        </div>
+        <div class="card">
+          <h3>Meeting Times</h3>
+          <p><strong>When:</strong> 1st Tuesday each month, 7:00 PM</p>
+          <p><strong>Where:</strong> Parish Hall, St. Christopher</p>
+          <p><strong>All men of the parish & school community are welcome.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <h2>Contact Us</h2>
+      <form class="form" action="https://formspree.io/f/your-form-id" method="POST">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your full name" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="How would you like to help?"></textarea>
+        </div>
+        <button class="btn" type="submit">Send</button>
+        <p class="muted small">By submitting, you agree to be contacted by the Holy Name Society.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="assets/hns-logo.png" alt="HNS Logo" width="36" height="36" />
+        <p class="muted small">© <span id="year"></span> Holy Name Society – St. Christopher Parish & School. All rights reserved.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#mission">Mission</a>
+        <a href="#events">Events</a>
+        <a href="#video">Video</a>
+        <a href="#get-involved">Get Involved</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+:root{
+  --blue:#2E5AA6;      /* primary (matches your logo) */
+  --blue-600:#264b89;
+  --blue-050:#eef4ff;
+  --cream:#f7f9fc;
+  --ink:#0f172a;
+  --muted:#64748b;
+  --white:#fff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(16,24,40,.08);
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.6;
+}
+
+.container{max-width:1100px;margin:0 auto;padding:clamp(16px,2vw,28px)}
+
+.site-header{
+  background:linear-gradient(140deg,var(--blue) 0%, var(--blue-600) 60%);
+  color:var(--white);
+}
+
+.nav{
+  display:flex;align-items:center;justify-content:space-between;gap:16px
+}
+.brand{display:flex;align-items:center;gap:10px;color:var(--white);font-weight:800;text-decoration:none}
+.menu{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+.menu a{color:var(--white);text-decoration:none;opacity:.95}
+.menu a:hover{opacity:1;text-decoration:underline}
+.nav-toggle{display:none}
+
+.hero{
+  display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:36px;
+  padding-block:56px;
+}
+.hero__text h1{
+  font-family:Merriweather, serif;
+  font-size:clamp(28px,4vw,48px);
+  line-height:1.2;margin:0 0 12px
+}
+.hero__text p{margin:0 0 18px;opacity:.95}
+.hero__cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero__logo img{width:100%;max-width:340px;filter:drop-shadow(0 14px 30px rgba(0,0,0,.18))}
+
+.section{padding-block:64px;background:var(--white)}
+.section--alt{background:var(--blue-050)}
+.section--accent{background:linear-gradient(180deg,var(--blue-050),#fff)}
+
+h2{font-size:clamp(22px,2.6vw,32px);margin:0 0 12px}
+h3{margin:0 0 8px}
+p{margin:0 0 10px}
+.muted{color:var(--muted)}
+.small{font-size:.9rem}
+.large{font-size:1.1rem}
+
+.btn{
+  display:inline-block;background:var(--white);color:var(--blue);
+  padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700;
+  box-shadow:var(--shadow);border:2px solid transparent
+}
+.btn:hover{transform:translateY(-1px)}
+.btn-outline{background:transparent;color:var(--white);border-color:rgba(255,255,255,.7)}
+.btn-small{padding:8px 14px;font-size:.95rem}
+.btn-light{background:var(--blue);color:var(--white)}
+
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;align-items:start}
+
+.card{
+  background:var(--white);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)
+}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card.quote{background:#fff7ed;border-left:6px solid #f59e0b}
+
+.checklist{padding-left:0;list-style:none}
+.checklist li{padding-left:28px;position:relative;margin:10px 0}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--blue);font-weight:800
+}
+
+.video-embed{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.video-embed iframe{width:100%;height:100%;border:0}
+
+.form{display:grid;gap:14px;max-width:640px}
+.form-row{display:grid;gap:8px}
+input,textarea{
+  border:1.5px solid #e5e7eb;border-radius:10px;padding:12px 14px;font-size:1rem;background:#fff
+}
+input:focus,textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(46,90,166,.15)}
+
+.site-footer{background:#0b1222;color:#cbd5e1}
+.footer-grid{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.site-footer a{color:#e2e8f0;text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+
+/* Responsive */
+@media (max-width: 960px){
+  .hero{grid-template-columns:1fr}
+  .cards{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width: 560px){
+  .menu{display:none}
+  .nav-toggle{display:block;background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;padding:8px 12px;border-radius:8px}
+  .grid-2,.cards{grid-template-columns:1fr}
+}
+// Mobile menu toggle
+const toggle = document.querySelector('.nav-toggle');
+const menu = document.getElementById('menu');
+if (toggle && menu) {
+  toggle.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!expanded));
+    menu.style.display = expanded ? 'none' : 'flex';
+  });
+}
+
+// Dynamic year
+document.getElementById('year').textContent = new Date().getFullYear();
